@@ -1,0 +1,94 @@
+   
+      /*  body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9; /* Cor de fundo suave *
+            margin: 20px;
+            text-align: center;
+        }
+        .container {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            max-width: 600px;
+            margin: 0 auto; /* Centraliza na tela *
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1 { color: #d63384; }  Cor rosa/roxa estilo Tupperware 
+        
+        input {
+            padding: 10px;
+            margin: 5px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            width: 70%;
+        }
+        .campo-pequeno {
+            width: 30%; 
+        }
+
+        
+        
+        button {
+            background-color: #d63384;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            margin-top: 10px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        button:hover { background-color: #b02a6b; } 
+
+        table {
+            width: 100%;
+            margin-top: 20px;
+            border-collapse: collapse;
+        }
+        th, td {
+            border-bottom: 1px solid #ddd;
+            padding: 10px;
+            text-align: left;
+        }
+        th { background-color: #eee; }
+        .btn-remover {
+            background-color: #ff4d4d;
+            padding: 5px 10px;
+            font-size: 12px;
+        }*/
+
+
+        .caixa_pacote{
+
+            width: 50px;
+            vertical-align: middle;
+            margin-right: 10px;
+        }
+
+        /* Estilo base */
+.bg-tupper { background-color: #d63384; color: white; }
+
+.caixa_pacote {
+    max-width: 100px; /* Controla o tamanho da imagem */
+    height: auto;
+}
+
+/* --- MÁGICA DA IMPRESSÃO (PDF) --- */
+@media print {
+    /* Esconde botões e campos de entrada */
+    .form-control, .btn, label, hr, .alert { display: none !important; }
+    
+    /* Mostra o título do relatório */
+    #tituloRelatorio { display: block !important; color: black; }
+    
+    /* Remove sombras e cores de fundo para economizar tinta */
+    .card, body, .container { 
+        box-shadow: none !important; 
+        border: none !important; 
+        background-color: white !important; 
+        margin-top: 0 !important;
+    }
+    
+    /* Garante que a tabela ocupe a folha toda */
+    table { width: 100% !important; border: 1px solid #000; }
+}
